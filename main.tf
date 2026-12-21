@@ -31,3 +31,4 @@ resource "docker_container" "web_server" {
     name = docker_network.lab_net.name
   }
 }
+ 
