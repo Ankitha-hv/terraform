@@ -14,11 +14,11 @@ resource "docker_image" "nginx" {
   keep_locally = false
 }
 
-resource "docker_network" "lab_net" {
+resource "docker_network" "lab_net1" {
   name = "vvce_iac"
 }
 
-resource "docker_container" "web_server" {
+resource "docker_container" "web_server1" {
   image = docker_image.nginx.image_id
   name  = "vvce-web"
 
