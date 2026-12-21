@@ -15,12 +15,12 @@ resource "docker_image" "nginx" {
 }
 
 resource "docker_network" "lab_net" {
-  name = "vvce_iac_network"
+  name = "vvce"
 }
 
 resource "docker_container" "web_server" {
   image = docker_image.nginx.image_id
-  name  = "vvce-web-server"
+  name  = "vvce-web"
 
   ports {
     internal = 81
