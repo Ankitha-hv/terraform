@@ -23,8 +23,8 @@ resource "docker_container" "web_server" {
   name  = "vvce-web"
 
   ports {
-    internal = 81
-    external = 8082
+    internal = 80
+    external = 8083
   }
 
   networks_advanced {
